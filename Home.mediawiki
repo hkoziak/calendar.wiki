@@ -1,3 +1,8 @@
 Welcome to the calendar wiki!
 
-Проект курсової роботи Козяк Г., ПКН-1.
+Course project by Halyna Koziak.
+
+You can read about all project states during development in weekly reports ("Щотижневі звіти" Wiki page) and all the main phases in 1-5 pages.
+Currently, Wiki pages are only in Ukrainian :(
+
+Also, do not hesitate to contact if you have a question - you are always welcome!
